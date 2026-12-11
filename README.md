@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Nima+Jalalabadi;Full+Stack+.NET+Developer;7%2B+Years+Building+for+the+Web;Open+to+Remote+%26+Hybrid+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Nima+Jalalabadi;Full+Stack+.NET+Developer;7%2B+Years+Building+for+the+Web;Open+to+Remote+%26+On-site+Roles" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -19,12 +19,12 @@ const nima = {
   currently: "Team Lead at Doorzy Tech, Saskatoon",
   experience: "7+ years",
   location: "Saskatoon, SK, Canada 🇨🇦",
-  stack: ["C#", ".NET", "ASP.NET Core", "SQL Server", "React", "Next.js", "Azure"],
-  openTo: "Remote across Canada · Hybrid · On-site in Saskatoon",
+  stack: ["C#", ".NET", "ASP.NET Core", "SQL Server", "React", "Next.js", "Azure", "AWS"],
+  openTo: "Remote across Canada · On-site in Saskatoon",
 };
 ```
 
-**Full Stack .NET Developer** with **7+ years of experience** designing, building and supporting secure web applications with C#, ASP.NET Core, Entity Framework Core and SQL Server, and responsive front ends in React, Next.js and TypeScript. Skilled in REST API design, relational data modelling, role-based security, and Azure cloud delivery with CI/CD, automated testing and monitoring.
+**Full Stack .NET Developer** with **7+ years of experience** designing, building and supporting secure web applications with C#, ASP.NET Core, Entity Framework Core and SQL Server, and responsive front ends in React, Next.js and TypeScript. Skilled in REST API design, relational data modelling, role-based security, and Azure and AWS cloud delivery with CI/CD, automated testing and monitoring.
 
 ## 🏗️ Selected Projects
 
@@ -61,6 +61,7 @@ const nima = {
 #### Database & Cloud
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
